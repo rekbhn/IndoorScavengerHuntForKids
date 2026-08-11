@@ -44,8 +44,6 @@ token:<token_id>
 
 - **Camera** — requested at runtime when opening the scanner (Kid mode).
 
-Personal Use only. Not for selling.
-
 ## Architecture
 
 MVVM with **Room**, **repository** layer, **Navigation Compose**, and **ViewModels** scoped per destination via `viewModel(factory = …)`.
